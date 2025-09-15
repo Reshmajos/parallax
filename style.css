@@ -1,0 +1,168 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+.navbar a{
+    font-size: 1.15 rem;
+    color: rgb(251, 249, 249);
+    font-weight: 500;
+    margin-left: 2.5rem;
+    text-decoration: none;
+}
+.icons{
+    position: absolute;
+    right: 5%;
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: none;
+}
+#main{
+    top: 50%;
+     font-size: 60px;
+}
+#check{
+    display: none;
+}
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1.3rem 1%;
+    background-color: rgb(0, 0, 0,.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+}
+.para{
+    position: absolute;
+    top: 500px;
+    left: 10px;
+    right: 10px;
+    color: white;
+    line-height: 1.8rem;
+    word-wrap: break-word;
+    background-color: rgb(0, 0, 0,.1);
+    backdrop-filter: blur(8px);
+    text-align: justify;
+}
+.logo{
+    color: rgb(0, 0, 0,.1);
+    text-decoration: none;
+    opacity: 100%;
+}
+h1{
+    position: absolute;
+    top:25%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    overflow: hidden;
+}
+.container{
+    position: relative;
+    overflow: hidden;
+}
+.img1{
+    background-image: url('wp15031387-japan-forest-4k-wallpapers.webp');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 800px;
+}
+.img2{
+    background-image: url('wp5561717-mountains-landscape-4k-wallpapers.jpg');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 800px;
+}
+.img3{
+    background-image: url('wp11679701-iceland-4k-wallpapers.jpg');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 800px;
+}
+.img4{
+    background-image: url('wp4576095-night-in-forest-wallpapers.jpg');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 800px;
+}
+@media(max-width:992px){
+    .header{
+        padding: 1.3rem 5%;
+        background-color: rgb(0, 0, 0,.1);
+        backdrop-filter: blur(50%);
+    }
+    #main{
+    top: 50%;
+     font-size: 50px;
+}
+.para{
+    top: 450px;
+    line-height: 1.4rem;
+}
+}
+@media(max-width:804px){
+    #main{
+    top: 50%;
+     font-size: 40px;
+}
+.para{
+    top: 420px;
+    line-height: 1.4rem;}}
+
+@media(max-width:407px){
+    #main{
+    top: 50%;
+     font-size: 30px;
+}}
+
+@media(max-width:768px){
+    .icons{
+        display: inline-flex
+    }
+    .icons #close{
+        display: none;
+    }
+    #check:checked~.icons #menu{
+        display: none;
+    }
+    #check:checked~.icons #close{
+        display: block;
+    }
+    .navbar{
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        height: 0;
+        background: rgb(0, 0, 0,.1);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        transition: .3s ease;
+        overflow: hidden;
+    }
+    #check:checked~.navbar{
+        height: 13rem;
+    }
+    .navbar a{
+        display: block;
+        font-size: 1.1rem;
+        margin: 1.5rem 0;
+        text-align: center;
+    }
+}
+
+
